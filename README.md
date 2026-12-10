@@ -64,7 +64,22 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GoTo Group (PT GoTo Gojek Tokopedia Tbk) is Indonesia's largest digital ecosystem, formed by the 2021 merger of ride-hailing / on-demand superapp Gojek and e-commerce marketplace Tokopedia. It operates three business pillars: On-Demand Services (Gojek — ride hailing GoRide / GoCar, food delivery GoFood, parcel delivery GoSend, logistics GoBox, courier GoSend), E-Commerce (Tokopedia marketplace and Mitra Tokopedia), and Financial Technology (GoTo Financial — GoPay, GoPayLater, GoInvestasi). In 2024 GoTo divested Tokopedia's e-commerce operations to TikTok Shop / ByteDance, retaining a 25% stake in the combined Tokopedia–TikTok Shop entity; the developer.tokopedia.com portal now redirects to TikTok Shop's partner platform. GoTo continues to operate Gojek and GoTo Financial directly. There is no single GoTo group-wide developer portal — partner integrations happen at the product level (Gojek partner programs, GoPay PSP integrations, TikTok Shop Open Platform for the former Tokopedia surface).
+GoTo Group (PT GoTo Gojek Tokopedia Tbk) is Indonesia's largest
+digital ecosystem, formed by the 2021 merger of ride-hailing /
+on-demand superapp Gojek and e-commerce marketplace Tokopedia. It
+operates three business pillars: On-Demand Services (Gojek — ride
+hailing GoRide / GoCar, food delivery GoFood, parcel delivery
+GoSend, logistics GoBox, courier GoSend), E-Commerce (Tokopedia
+marketplace and Mitra Tokopedia), and Financial Technology (GoTo
+Financial — GoPay, GoPayLater, GoInvestasi). In 2024 GoTo divested
+Tokopedia's e-commerce operations to TikTok Shop / ByteDance,
+retaining a 25% stake in the combined Tokopedia–TikTok Shop
+entity; the developer.tokopedia.com portal now redirects to
+TikTok Shop's partner platform. GoTo continues to operate Gojek
+and GoTo Financial directly. There is no single GoTo group-wide
+developer portal — partner integrations happen at the product
+level (Gojek partner programs, GoPay PSP integrations, TikTok
+Shop Open Platform for the former Tokopedia surface).
 
 **Areas:** Super App · Ride Hailing · Food Delivery · Last Mile Delivery · E-Commerce · Digital Payments · Indonesia · Southeast Asia · Gojek · Tokopedia
 
@@ -91,7 +106,22 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Goto Gojek Agentic Access](https://apis.io/agentic-access/goto-gojek/goto-gojek-agentic-access/)
+- [GoTo Group (Gojek + Tokopedia) Agentic Access](https://apis.io/agentic-access/goto-gojek/goto-gojek-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [ChargeRequest](https://apis.io/schemas/goto-gojek/goto-gojek-charge-request/)
+- [ChargeResponse](https://apis.io/schemas/goto-gojek/goto-gojek-charge-response/)
+- [RefundRequest](https://apis.io/schemas/goto-gojek/goto-gojek-refund-request/)
+- [TransactionStatus](https://apis.io/schemas/goto-gojek/goto-gojek-transaction-status/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Goto Gojek Context](https://apis.io/jsonld/goto-gojek/goto-gojek-context/)
 
 #### Collections (3)
 
@@ -101,52 +131,61 @@ Postman and Open Collection request collections.
 - [Midtrans Core API (GoTo Financial) Tokenization API](https://apis.io/collections/goto-gojek/open-goto-gojek-tokenization-api/)
 - [Midtrans Core API (GoTo Financial) Tokenization Transactions API](https://apis.io/collections/goto-gojek/open-goto-gojek-transactions-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GoTo Group (Gojek + Tokopedia) API Rules](https://apis.io/rules/goto-gojek/goto-gojek-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Goto Gojek Authentication](https://apis.io/security/goto-gojek/goto-gojek-authentication/)
-- [Goto Gojek Domain Security](https://apis.io/security/goto-gojek/goto-gojek-domain-security/)
+- [GoTo Group (Gojek + Tokopedia) Authentication](https://apis.io/security/goto-gojek/goto-gojek-authentication/)
+- [GoTo Group (Gojek + Tokopedia) Domain Security](https://apis.io/security/goto-gojek/goto-gojek-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Goto Gojek Plans Pricing](https://apis.io/plans/goto-gojek/goto-gojek-plans-pricing/)
+- [GoTo Group (Gojek + Tokopedia) Plans Pricing](https://apis.io/plans/goto-gojek/goto-gojek-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Goto Gojek Rate Limits](https://apis.io/rate-limits/goto-gojek/goto-gojek-rate-limits/)
+- [GoTo Group (Gojek + Tokopedia) Rate Limits](https://apis.io/rate-limits/goto-gojek/goto-gojek-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Goto Gojek Finops](https://apis.io/finops/goto-gojek/goto-gojek-finops/)
+- [GoTo Group (Gojek + Tokopedia) Finops](https://apis.io/finops/goto-gojek/goto-gojek-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.gotocompany.com/)
+- [Getting started](https://docs.midtrans.com/docs/snap-preparation)
+- [Pricing](https://docs.midtrans.com/docs/pricing)
 - [Blog](https://www.gotocompany.com/news/press)
+- [Privacy policy](https://www.gotocompany.com/terms-and-condition/privacy-notice)
 
 ## API Evangelist rating
 
-**Kin Score 21.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 24.0** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 67.0 |
-| Contract quality | 42.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Discoverability | 67.9 |
+| Contract quality | 48.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -169,8 +208,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.7** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/goto-gojek/](https://apis.io/providers/goto-gojek/).
 
